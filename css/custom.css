@@ -1,0 +1,10 @@
+/* 隱藏 Icarus 頁尾 Powered by Hexo & Icarus 區塊 */
+footer.footer .level-start > p:nth-child(2),
+footer.footer .level-start p + p {
+  display: none;
+}
+.footer {
+  height: 50px;
+  padding-top: 5px !important;
+  padding-bottom: 5px !important;
+}

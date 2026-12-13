@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="28" viewBox="0 0 176 28" fill="none">
+  
+  
+  <polygon points="13,2 23.5,8 13,14 2.5,8" fill="#38BDF8" />
+  
+  <polygon points="2.5,8 13,14 13,26 2.5,20" fill="#0284C7" />
+  
+  <polygon points="23.5,8 13,14 13,26 23.5,20" fill="#4F46E5" />
+  
+  <path d="M9.2 8.8V19.2M17.2 8.8L11.4 14L17.2 19.2" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <text x="33" y="19.5" fill="#0F172A" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="16.5" font-weight="800" letter-spacing="-0.2">
+    Kevin's
+  </text>
+  <text x="100" y="19.5" fill="#334155" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="16.5" font-weight="600" letter-spacing="0.3">
+    Blog
+  </text>
+</svg>
